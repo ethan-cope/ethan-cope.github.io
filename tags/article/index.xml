@@ -7,7 +7,18 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright>
-    <lastBuildDate>Wed, 31 Dec 2025 20:03:05 -0800</lastBuildDate><atom:link href="https://ethan-cope.github.io/tags/article/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 25 Jul 2026 10:53:53 -0700</lastBuildDate><atom:link href="https://ethan-cope.github.io/tags/article/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>🧧 Minimum Viable Mandarin</title>
+      <link>https://ethan-cope.github.io/posts/mandarin/</link>
+      <pubDate>Sat, 25 Jul 2026 10:53:53 -0700</pubDate>
+      
+      <guid>https://ethan-cope.github.io/posts/mandarin/</guid>
+      <description>View from a pagoda in Suzhou&amp;rsquo;s Humble Administrator&amp;rsquo;s Garden
+  Three weeks before my trip to Shanghai, it occurred to me that I spoke exactly zero Mandarin. Trying to rectify this in a time crunch proved harder than I thought.
+The logical thing to do is start with a language course, right? Well, it turns out that most language courses try to teach the whole language. They often want you to understand the grammar, and lay a solid foundation to build towards full fluency.</description>
+    </item>
+    
     <item>
       <title>🗼 What is this weird tower doing in a San Jose Suburb?</title>
       <link>https://ethan-cope.github.io/posts/longlines/</link>
@@ -100,16 +111,6 @@ Sure, I&amp;rsquo;ve driven in for a few concerts - but that&amp;rsquo;s not exp
       <description>Some viewers (especially programmers) may find the following image disturbing:
  Charitably, software gore
   Ouch. Is that Python or Javascript? And do I spy inline CSS styling? To quote The Talking Heads, &amp;ldquo;How did I get here?&amp;quot; After all, no one ever sets out to write bad code. While bad code can result from laziness or inexperience, I want to spend this article discussing a third source: Scope Creep.</description>
-    </item>
-    
-    <item>
-      <title>🏙️ Is Nagoya Boring?</title>
-      <link>https://ethan-cope.github.io/posts/twodaysinnagoya/</link>
-      <pubDate>Sat, 01 Feb 2025 19:44:06 -0800</pubDate>
-      
-      <guid>https://ethan-cope.github.io/posts/twodaysinnagoya/</guid>
-      <description>Recently, it seems like everyone I talk to is either visiting or returning from Japan. This isn&amp;rsquo;t just my observation - according to multiple sources, Japan&amp;rsquo;s post-covid tourism numbers are through the roof. While many plan their trips around the glitz and glamor of Tokyo or the rich culture of Kyoto, there&amp;rsquo;s another city that I&amp;rsquo;ve yet to see on any itinerary - Nagoya.
-Despite being it&amp;rsquo;s third largest metro area, Nagoya is nationally renowned as &amp;ldquo;Japan&amp;rsquo;s most boring city&amp;rdquo;.</description>
     </item>
     
   </channel>
