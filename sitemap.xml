@@ -2,16 +2,52 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://ethan-cope.github.io/tags/article/</loc>
-    <lastmod>2026-07-25T10:53:53-07:00</lastmod>
+    <loc>https://ethan-cope.github.io/tags/architecture/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
   </url><url>
-    <loc>https://ethan-cope.github.io/tags/china/</loc>
-    <lastmod>2026-07-25T10:53:53-07:00</lastmod>
+    <loc>https://ethan-cope.github.io/tags/article/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
+  </url><url>
+    <loc>https://ethan-cope.github.io/tags/blog/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
+  </url><url>
+    <loc>https://ethan-cope.github.io/tags/essay/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
   </url><url>
     <loc>https://ethan-cope.github.io/tags/exploration/</loc>
-    <lastmod>2026-07-25T10:53:53-07:00</lastmod>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
   </url><url>
     <loc>https://ethan-cope.github.io/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
+  </url><url>
+    <loc>https://ethan-cope.github.io/tags/musings/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
+  </url><url>
+    <loc>https://ethan-cope.github.io/posts/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
+  </url><url>
+    <loc>https://ethan-cope.github.io/tags/sanfrancisco/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
+  </url><url>
+    <loc>https://ethan-cope.github.io/tags/siliconvalley/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
+  </url><url>
+    <loc>https://ethan-cope.github.io/tags/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
+  </url><url>
+    <loc>https://ethan-cope.github.io/tags/tech/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
+  </url><url>
+    <loc>https://ethan-cope.github.io/tags/technology/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
+  </url><url>
+    <loc>https://ethan-cope.github.io/tags/urbanism/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
+  </url><url>
+    <loc>https://ethan-cope.github.io/posts/siliconvalley/</loc>
+    <lastmod>2026-12-12T17:11:36-08:00</lastmod>
+  </url><url>
+    <loc>https://ethan-cope.github.io/tags/china/</loc>
     <lastmod>2026-07-25T10:53:53-07:00</lastmod>
   </url><url>
     <loc>https://ethan-cope.github.io/tags/language/</loc>
@@ -23,20 +59,11 @@
     <loc>https://ethan-cope.github.io/tags/mandarin/</loc>
     <lastmod>2026-07-25T10:53:53-07:00</lastmod>
   </url><url>
-    <loc>https://ethan-cope.github.io/posts/</loc>
-    <lastmod>2026-07-25T10:53:53-07:00</lastmod>
-  </url><url>
-    <loc>https://ethan-cope.github.io/tags/</loc>
-    <lastmod>2026-07-25T10:53:53-07:00</lastmod>
-  </url><url>
     <loc>https://ethan-cope.github.io/tags/travel/</loc>
     <lastmod>2026-07-25T10:53:53-07:00</lastmod>
   </url><url>
     <loc>https://ethan-cope.github.io/posts/mandarin/</loc>
     <lastmod>2026-07-25T10:53:53-07:00</lastmod>
-  </url><url>
-    <loc>https://ethan-cope.github.io/tags/blog/</loc>
-    <lastmod>2025-12-31T20:03:05-08:00</lastmod>
   </url><url>
     <loc>https://ethan-cope.github.io/tags/brutalism/</loc>
     <lastmod>2025-12-31T20:03:05-08:00</lastmod>
@@ -53,9 +80,6 @@
     <loc>https://ethan-cope.github.io/tags/mmwave/</loc>
     <lastmod>2025-12-31T20:03:05-08:00</lastmod>
   </url><url>
-    <loc>https://ethan-cope.github.io/tags/technology/</loc>
-    <lastmod>2025-12-31T20:03:05-08:00</lastmod>
-  </url><url>
     <loc>https://ethan-cope.github.io/posts/longlines/</loc>
     <lastmod>2025-12-31T20:03:05-08:00</lastmod>
   </url><url>
@@ -63,9 +87,6 @@
     <lastmod>2025-12-27T11:50:00-08:00</lastmod>
   </url><url>
     <loc>https://ethan-cope.github.io/tags/dart/</loc>
-    <lastmod>2025-12-27T11:50:00-08:00</lastmod>
-  </url><url>
-    <loc>https://ethan-cope.github.io/tags/essay/</loc>
     <lastmod>2025-12-27T11:50:00-08:00</lastmod>
   </url><url>
     <loc>https://ethan-cope.github.io/tags/future/</loc>
@@ -81,9 +102,6 @@
     <lastmod>2025-12-27T11:50:00-08:00</lastmod>
   </url><url>
     <loc>https://ethan-cope.github.io/tags/urban-planning/</loc>
-    <lastmod>2025-12-27T11:50:00-08:00</lastmod>
-  </url><url>
-    <loc>https://ethan-cope.github.io/tags/urbanism/</loc>
     <lastmod>2025-12-27T11:50:00-08:00</lastmod>
   </url><url>
     <loc>https://ethan-cope.github.io/posts/silverlinept2/</loc>
@@ -102,9 +120,6 @@
     <lastmod>2025-09-07T18:54:22-07:00</lastmod>
   </url><url>
     <loc>https://ethan-cope.github.io/tags/music/</loc>
-    <lastmod>2025-09-07T18:54:22-07:00</lastmod>
-  </url><url>
-    <loc>https://ethan-cope.github.io/tags/musings/</loc>
     <lastmod>2025-09-07T18:54:22-07:00</lastmod>
   </url><url>
     <loc>https://ethan-cope.github.io/tags/physical-media/</loc>
@@ -143,9 +158,6 @@
     <loc>https://ethan-cope.github.io/posts/pomodorotimer/</loc>
     <lastmod>2025-08-28T18:52:38-07:00</lastmod>
   </url><url>
-    <loc>https://ethan-cope.github.io/tags/architecture/</loc>
-    <lastmod>2025-08-18T22:05:04-07:00</lastmod>
-  </url><url>
     <loc>https://ethan-cope.github.io/tags/college/</loc>
     <lastmod>2025-08-18T22:05:04-07:00</lastmod>
   </url><url>
@@ -163,9 +175,6 @@
   </url><url>
     <loc>https://ethan-cope.github.io/posts/essay1streamingservices/</loc>
     <lastmod>2025-05-28T09:13:51-07:00</lastmod>
-  </url><url>
-    <loc>https://ethan-cope.github.io/tags/sanfrancisco/</loc>
-    <lastmod>2025-04-26T10:03:08-07:00</lastmod>
   </url><url>
     <loc>https://ethan-cope.github.io/posts/sftransit/</loc>
     <lastmod>2025-04-26T10:03:08-07:00</lastmod>
